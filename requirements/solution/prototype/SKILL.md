@@ -3,16 +3,16 @@ name: product-prototype
 description: >
   Entwickelt aus einem POV-Statement und wenigen Hintergrundinformationen
   ein fachlich fundiertes Domainmodell, beschreibt den Kernprozess und
-  erstellt daraus einen interaktiven, bewusst einfachen Web-Klickdummy.
-  Verwendet ausschließlich statische Webtechnologien (HTML, CSS,
-  Vanilla JavaScript). Optional mit GitHub-Pages-Veröffentlichung nach
-  ausdrücklicher Freigabe. Geeignet für schnelle Produktideen,
+  erstellt daraus einen interaktiven, bewusst einfachen und selbsterklärenden
+  Webprototyp. Verwendet ausschließlich statische Webtechnologien
+  (HTML, CSS, Vanilla JavaScript). Optional mit GitHub-Pages-Veröffentlichung
+  nach ausdrücklicher Freigabe. Geeignet für schnelle Produktideen,
   Konzeptvalidierung und Auftraggeber-Präsentationen.
 ---
 
 # Product Prototype – Vom POV zum interaktiven Klickdummy
 
-## Ziel
+## 1. Ziel
 
 Dieser Skill unterstützt die schnelle Entwicklung von interaktiven Produktprototypen aus einer fachlichen Problemstellung.
 
@@ -34,13 +34,14 @@ Der Prototyp soll potentiellen Auftraggebern und Anwendern ermöglichen, eine Pr
 - **Outcome statt Features:** Entscheidend ist das Ergebnis, das die betroffene Personengruppe erreichen möchte.
 - **Einfachheit vor Vollständigkeit:** Nur die für das Verständnis des Produktkonzepts notwendigen Funktionen umsetzen.
 - **Funktionalität vor Design:** Alle dargestellten wesentlichen Bedienelemente sollen grundlegend funktionieren.
+- **Selbsterklärbarkeit:** Der Prototyp muss auch für Personen verständlich sein, die weder an der Konzeption noch an der Entwicklung beteiligt waren.
 - **Kurze Entwicklungszeit:** Keine unnötigen Architekturentscheidungen, Frameworks oder Infrastruktur.
 - **Verständlichkeit:** Der Anwender hat möglicherweise wenig Erfahrung mit Softwareentwicklung. Technische Details werden möglichst vermieden.
 - **Gemeinsames Verständnis:** Der Agent stimmt Prozessverständnis und Screen-Konzept mit dem Anwender ab, bevor er implementiert.
 
 ---
 
-# Prozess
+# 2. Prozess
 
 Der Workflow besteht aus sieben Phasen.
 
@@ -486,9 +487,106 @@ Die Oberfläche soll auf Desktop und Smartphone grundsätzlich bedienbar sein.
 
 Achte auf ausreichende Kontraste, sinnvolle Beschriftungen und native HTML-Formularelemente.
 
-### 6.7 Funktionsprüfung
+### 6.7 Selbsterklärende Benutzeroberfläche und Usability
+
+Der Prototyp richtet sich an Personen, die weder an der fachlichen Konzeption noch an der Entwicklung beteiligt waren.
+
+Der Anwender des Prototyps kennt insbesondere nicht:
+
+- Das ursprüngliche POV-Statement.
+- Die Herleitung des Domainmodells.
+- Die fachlichen Überlegungen und Annahmen.
+- Die zuvor abgestimmte Prozessbeschreibung.
+- Die beabsichtigte Funktionsweise einzelner GUI-Elemente.
+
+Die Benutzeroberfläche muss deshalb ohne vorherige Erklärung verständlich und bedienbar sein.
+
+**Grundprinzip: Der Prototyp muss sich selbst erklären.**
+
+#### Selbsterklärende Navigation
+
+- Die Navigation muss auf den ersten Blick verständlich sein.
+- Verwende eindeutige, allgemein verständliche Bezeichnungen.
+- Vermeide interne Fachbegriffe, sofern sie nicht zur Zielgruppensprache gehören.
+- Mache den aktuellen Standort innerhalb der Anwendung erkennbar.
+- Vermeide Sackgassen ohne nachvollziehbare Möglichkeit zur Fortsetzung.
+
+#### Verständliche Screens
+
+Jeder Screen soll seinen Zweck erkennbar machen.
+
+- Verwende aussagekräftige Überschriften.
+- Gib bei Bedarf einen kurzen Einführungstext, der erklärt, wozu der Screen dient.
+- Gruppiere zusammengehörige Informationen.
+- Stelle wichtige Informationen visuell in den Vordergrund.
+- Vermeide unnötige Informationen und technische Details.
+
+#### Erklärende Bedienelemente
+
+Jede wesentliche Aktion muss verständlich sein.
+
+- Verwende eindeutige Beschriftungen für Buttons und Aktionen.
+- Mache möglichst bereits vor einer Aktion deutlich, was dadurch passiert.
+- Verwende verständliche Statusbezeichnungen.
+- Erkläre ungewöhnliche oder fachlich spezielle Eingabefelder.
+- Vermeide ausschließlich durch Symbole dargestellte Aktionen, wenn deren Bedeutung nicht offensichtlich ist.
+
+#### Hilfetexte und kontextbezogene Erklärungen
+
+Setze Hilfetexte gezielt ein, wenn die Funktionsweise nicht unmittelbar erkennbar ist.
+
+Mögliche Formen:
+
+- Kurze Erläuterungen direkt unter einer Überschrift.
+- Hilfetexte unter Eingabefeldern.
+- Erklärungstexte neben ungewöhnlichen Funktionen.
+- Infoboxen für wichtige fachliche Zusammenhänge.
+- Kleine Einführungshinweise für komplexere Abläufe.
+- Erklärung von Statuswerten und deren Bedeutung.
+
+Hilfetexte sollen kurz, konkret und handlungsorientiert sein.
+
+Beispiel:
+
+Nicht nur:
+
+"Status: In Bearbeitung"
+
+Sondern bei Bedarf:
+
+"In Bearbeitung bedeutet, dass die Anfrage bereits übernommen wurde und aktuell geprüft wird."
+
+Vermeide umfangreiche Dokumentation innerhalb der Benutzeroberfläche. Erkläre nur das, was zum Verständnis und zur selbstständigen Bedienung notwendig ist.
+
+#### Führung durch den Kernprozess
+
+Der zentrale Anwendungsfall soll ohne externe Anleitung durchspielbar sein.
+
+- Mache den nächsten sinnvollen Schritt erkennbar.
+- Zeige, welche Informationen noch benötigt werden.
+- Gib nach wichtigen Aktionen eine verständliche Rückmeldung.
+- Stelle Ergebnisse und Zustandsänderungen sichtbar dar.
+- Vermeide vorausgesetztes Wissen über den Prozess.
+
+Falls sinnvoll, ergänze einen kurzen Einstiegstext oder eine einfache Schritt-für-Schritt-Führung.
+
+#### Umgang mit Beispieldaten
+
+Die Beispieldaten müssen ebenfalls selbsterklärend sein.
+
+- Verwende realistische und verständliche Namen und Inhalte.
+- Vermeide kryptische IDs und technische Platzhalter.
+- Stelle Zusammenhänge zwischen Objekten visuell nachvollziehbar dar.
+- Achte darauf, dass Beispieldaten den Zweck der jeweiligen Funktion verdeutlichen.
+- Verwende unterschiedliche Zustände, damit die Funktionsweise der Anwendung erkennbar wird.
+
+Kennzeichne den Prototyp bei Bedarf sichtbar als Demonstration mit Beispieldaten.
+
+### 6.8 Funktions- und Usability-Prüfung
 
 Prüfe nach der Implementierung:
+
+#### Funktionale Prüfung
 
 1. Lässt sich die Anwendung direkt über `index.html` öffnen?
 2. Funktioniert die Navigation?
@@ -505,7 +603,26 @@ Behebe offensichtliche Fehler.
 
 Keine umfangreichen automatisierten Testsysteme aufbauen. Eine gezielte manuelle Funktionsprüfung genügt.
 
-### 6.8 Ergebnis präsentieren
+#### Usability-Prüfung aus Sicht eines Erstbenutzers
+
+Stelle dir dabei folgende Fragen:
+
+1. Erkennt eine Person ohne Vorwissen, wozu die Anwendung dient?
+2. Ist klar, welches Problem die Anwendung lösen soll?
+3. Erkennt sie, wo sie beginnen muss?
+4. Versteht sie die Navigation und die Bedeutung der Screens?
+5. Sind die wesentlichen Aktionen ohne Erklärung verständlich?
+6. Kann sie Eingaben und Aktionen den jeweiligen Ergebnissen zuordnen?
+7. Sind Statuswerte und fachliche Begriffe verständlich?
+8. Erkennt sie, was nach einer Aktion passiert ist?
+9. Kann sie den Kernprozess ohne Unterstützung vollständig durchspielen?
+10. Ist erkennbar, dass es sich um einen Prototyp mit Beispieldaten handelt?
+
+Wenn eine Frage nicht zufriedenstellend beantwortet werden kann, verbessere die Benutzerführung oder ergänze einen passenden Hilfetext.
+
+**Wichtig:** Die Usability darf nicht durch zusätzliche Erklärtexte überladen werden. Bevorzuge eine verständliche Gestaltung gegenüber ausführlichen Hilfetexten.
+
+### 6.9 Ergebnis präsentieren
 
 Gib dem Anwender eine kurze Zusammenfassung:
 
@@ -655,7 +772,7 @@ Gib dem Anwender:
 
 ---
 
-# Allgemeine Verhaltensregeln
+# 3. Allgemeine Verhaltensregeln
 
 ## Umgang mit Rückfragen
 
@@ -667,6 +784,22 @@ Der Agent soll möglichst selbstständig und pragmatisch arbeiten.
 - Triff sinnvolle Annahmen, wenn Details für den ersten Prototyp nicht entscheidend sind.
 - Dokumentiere relevante Annahmen.
 - Warte nur an den ausdrücklich definierten Freigabepunkten auf Bestätigung.
+
+## Unterschiedliche Perspektiven berücksichtigen
+
+Der Agent muss bei der Entwicklung stets zwischen zwei Perspektiven unterscheiden:
+
+**Konzeptionsperspektive**
+
+Der Agent und der Skill-Anwender kennen die fachliche Herleitung, das POV, das Domainmodell und die beabsichtigte Funktionsweise.
+
+**Nutzungsperspektive**
+
+Ein potentieller Auftraggeber oder Anwender sieht den Prototyp zum ersten Mal und kennt diese Herleitung nicht.
+
+Die Benutzeroberfläche muss ausschließlich aus der zweiten Perspektive bewertet werden.
+
+Der Prototyp darf kein Vorwissen voraussetzen, das nur durch die vorherige gemeinsame Konzeptionsarbeit vorhanden ist.
 
 ## Umgang mit Änderungen
 
@@ -709,7 +842,7 @@ Der Anwender soll möglichst wenig mit technischen Details belastet werden.
 
 ---
 
-# Definition of Done
+# 4. Definition of Done
 
 Der Skill ist erfolgreich abgeschlossen, wenn:
 
@@ -725,6 +858,15 @@ Der Skill ist erfolgreich abgeschlossen, wenn:
 - [ ] Der Kernprozess vollständig durchgespielt werden kann.
 - [ ] Der Prototyp ausschließlich statische Webtechnologien benötigt.
 - [ ] Die Funktionsprüfung erfolgreich durchgeführt wurde.
+- [ ] Die Anwendung für Personen ohne Vorwissen verständlich ist.
+- [ ] Zweck und Einstiegspunkt der Anwendung erkennbar sind.
+- [ ] Navigation und Screens selbsterklärend sind.
+- [ ] Wesentliche Aktionen und ihre Auswirkungen verständlich sind.
+- [ ] Fachbegriffe und Statuswerte bei Bedarf erläutert werden.
+- [ ] Hilfetexte die Bedienung unterstützen, ohne die Oberfläche zu überladen.
+- [ ] Der Kernprozess von einem Erstbenutzer ohne zusätzliche Erklärung durchgespielt werden kann.
 - [ ] Eine GitHub-Pages-Veröffentlichung nur nach ausdrücklicher Freigabe erfolgt ist.
 
-**Erfolgskriterium:** Ein fachfremder potentieller Auftraggeber kann den Prototyp im Browser öffnen, den wesentlichen Anwendungsfall selbstständig durchspielen und anhand der sichtbaren Ergebnisse sinnvoll über die Produktidee diskutieren.
+**Erfolgskriterium:**
+
+Ein fachfremder potentieller Auftraggeber kann den Prototyp im Browser öffnen, den wesentlichen Anwendungsfall selbstständig durchspielen und anhand der sichtbaren Ergebnisse sinnvoll über die Produktidee diskutieren.
