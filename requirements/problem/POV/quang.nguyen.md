@@ -1,3 +1,4 @@
-ausländische Studenten
-eine Art Orientierungsveranstaltung/Orientierungstag,
-weil ihnen oft am ersten Tag Uni viele Informationen fehlen
+Studenten,
+bessere Überblick während des Bewerbungsprozesses für das Studium, während die ersten Tage des Studiums (Einstiegs-/Orientierungswoche) oder verbesserten Umgang mit Bezahlung in der Mensa.
+dazu ist oft das LSF mangelhaft
+
