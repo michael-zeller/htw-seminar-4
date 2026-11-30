@@ -1,3 +1,4 @@
-Studierende brauchen
-eine benutzerfreundliche und funktionsreiche Vernetzungsplattform,
-weil das die Erhaltung und Aufbau zwischenmenschlicher Beziehungen vereinfacht.
+# Pov #
+>**Studierende** brauchen
+eine _benutzerfreundliche_ und _funktionsreiche_ __Vernetzungsplattform__,
+weil das die Erhaltung und Aufbau __zwischenmenschlicher Beziehungen__ vereinfacht.
