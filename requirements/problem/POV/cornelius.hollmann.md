@@ -1,3 +1,3 @@
 Studierende,
 brauchen Reservierungsmöglichkeiten,
-um gemeinsam und in ruhe an Projekten in leeren Räumen arbeiten zu können
+um gemeinsam und in Ruhe an Projekten in leeren Räumen arbeiten zu können
