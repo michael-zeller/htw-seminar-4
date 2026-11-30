@@ -1,2 +1,2 @@
 # Point of View (POV)
-Die Studenten brauchen in der Mensa Ladegeräte, die nicht nur bargeld akzeptieren sondern auch Karte, damit sie auch ohne bargeld essen können.
+Die Studenten brauchen in der Mensa für ihre Mensakarte Aufladegeräte, die nicht nur Bargeld akzeptieren, sondern auch eine Bank-Karte, damit sie auch ohne Bargeld aufladen können.
