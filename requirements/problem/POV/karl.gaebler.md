@@ -1,3 +1,3 @@
-Dozenten an der HTW Berlin
-möchten den Unterricht kreativ, abwechslungsreich und spannend gestalten,
-damit die Studierenden dem Unterricht folgen können, Interesse für die Fachrichtung entwickeln und zusätzlich gute Noten in dem Modul schreiben.
+Studierende an der HTW Berlin
+brauchen ein regelmäßige Sprechstunde mit Dozierenden oder Kommilitonen, auch mit der Option zur Anonymität,
+weil Verständnis-Fragen und Probleme beim Lernen oft eine schnelle Lösung verlangen und die Anonymität Möglichkeiten bietet unbefangen Fragen zu stellen.
